@@ -1,0 +1,19 @@
+# Informe Número 2
+## Objetivos
+* Objetivo General
+    - Familiarizar al alumno con el uso del microprocesador arduino.
+* Objetivos Específicos
+    - Reconocer todos los componentes necesarios.
+    - Realizar las conexiones de los circuitos necesarios entre los elementos utilizados.
+    - Comprobar procedimiento que realizan los códigos a ejecutar.
+    - Comprender el funcionamiento de un LED.
+## Elementos utilizados
+* Arduino UNO
+* LED
+* Resistencia
+* Cables
+* Protoboard
+## Método experimental
+Inicialmente el profesor explica brevemente que acciones se llevarán a cabo en la experiencia. La mayoría del alumnado presente, no contaba con el programa "Arduino" en su computador, por lo cual el primer problema a resolver fue que todos contaran con este. Posterior a esto el profesor indica realizar la conexión de un PIN del microprocesador pasando por una resistencia eléctrica y un LED en un protoboard, para finalmente re circular en la tierra (o como esta escrito en la placa "GND").
+### Circuito N°1
+Se realizan las conexiones mostradas en la Imagen N°1 (simulación realizada en TinkerCad), para posteriormente energizar el circuito conectando el Arduino al computador; después de comprobar que el microprocesador esta recibiendo corriente eléctrica se procede a "verificar y "subir" un código de ejemplo, este energiza el LED a ensayar por 1000 mili segundos y lo desenergiza por el mismo intervalo de tiempo. En este punto el profesor explica cada una de las funciones y palabras claves que componen dicho código, finalmente se comprueba el correcto funcionamiento entre el código ejemplo y la ejecución realizada por el LED.
