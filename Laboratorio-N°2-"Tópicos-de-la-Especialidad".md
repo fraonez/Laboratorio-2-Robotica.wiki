@@ -1,4 +1,5 @@
 # Informe Número 2
+### Joaquín Aníbal González Bravo, Grupo 1
 ## Objetivos
 * Objetivo General
     - Familiarizar al alumno con el uso del microprocesador arduino.
