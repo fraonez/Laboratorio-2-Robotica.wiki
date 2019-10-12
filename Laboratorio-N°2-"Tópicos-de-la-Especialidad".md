@@ -19,12 +19,9 @@ Inicialmente el profesor explica brevemente que acciones se llevarán a cabo en 
 ### Circuito N°1
 Se realizan las conexiones mostradas en la Imagen N°1 (simulación realizada en TinkerCad), para posteriormente energizar el circuito conectando el Arduino al computador; después de comprobar que el microprocesador esta recibiendo corriente eléctrica se procede a "verificar y "subir" un código de ejemplo, este energiza el LED a ensayar por 1000 mili segundos y lo desenergiza por el mismo intervalo de tiempo. En este punto el profesor explica cada una de las funciones y palabras claves que componen dicho código, finalmente se comprueba el correcto funcionamiento entre el código ejemplo y la ejecución realizada por el LED.
 
-
 Circuito eléctrico: https://github.com/fraonez/joaquin/blob/master/Circuito.png
 
-
 Circuito simulado en TinkerCad: https://github.com/fraonez/joaquin/blob/master/ArduinoTinkercad.png
-
 
 Código utilizado: https://github.com/fraonez/joaquin/blob/master/Blink.ino
 ### Circuito N°2
