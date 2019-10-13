@@ -26,6 +26,7 @@ Circuito eléctrico:
 Circuito en TinkerCad:
 
 ![](https://github.com/fraonez/Laboratorio-2-Robotica/blob/master/ArduinoTinkercad.png)
+
 Código utilizado: https://github.com/fraonez/joaquin/blob/master/Blink.ino
 ### Circuito N°2
 Básicamente consiste en el mismo circuito anterior, la modificación que se realizó, es el código de programación, para este caso la tarea a realizar por el microcontrolador era recorrer un ciclo "for", el cual poseía un contador entre 1 y 10, logrando que el actuador se energizara y desenergizara 1 segundo, para en la segunda fase hacerlo por 2 segundos y de este modo llegar  hasta 10 segundos para repetir el ciclo.
@@ -43,3 +44,7 @@ Cuando le aplicamos tensión que permite polarizar directamente a los extremos d
 
 ## Conclusión
 Se concluye el cumplimiento de los requerimientos u objetivos planteados inicialmente, cabe mencionar que las mayores dificultades del ensayo radicaron en ámbitos de programación y en el reconocimiento de los componentes. Fue posible realizar las conexiones necesarias para el circuito, así como también lograr incorporar el código realizado, en el arduino UNO. También se encontraron dificultades a la hora de desarrollar el repositorio en Github, puntualmente con subir archivos a la plataforma, pudiendo finalmente resolver estas dudas. Por ultimo, se entiende el procedimiento necesario para desarrollar tareas con el microcontrolador y llevarlas a cabo con un actuador, como lo fue el LED en este caso.
+
+## Referencias
+* https://www.tecnicasei.com/como-funciona-un-led/
+* https://www.inventable.eu/2010/08/23/como-conectar-un-led/
